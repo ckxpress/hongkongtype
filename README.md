@@ -6,7 +6,7 @@ A digital revival of Hong Kong Type (香港字), the 19th-century Chinese letter
 
 | File | Characters | Method |
 | --- | --- | --- |
-| `fonts/HongKongType-0.2.otf`, `.woff2` | 4,354 | Each character is traced from one real printing. Ink spread, nicks and thin strokes are kept. |
+| `fonts/HongKongType-0.2.1.otf`, `.woff2` | 4,355 | Each character is traced from one real printing. Ink spread, nicks and thin strokes are kept. |
 | `fonts/HongKongTypeTrial.otf` | 1,941 | First trial (0.1). Each character is averaged from several printings, so it is smoother. |
 
 The two install under different family names, "Hong Kong Type" and "Hong Kong Type Trial".

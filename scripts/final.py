@@ -1,5 +1,5 @@
 import pickle
-G,s=pickle.load(open('g7.pkl','rb'));I=pickle.load(open('g7.pkl.info','rb'))
+G,s=pickle.load(open('g9.pkl','rb'));I=pickle.load(open('g9.pkl.info','rb'))
 mv={'撼':'搣','嘛':'痲','幅':'煏'}
 if '憭' not in G:mv['燎']='憭'
 for a,b in mv.items():G[b]=G.pop(a);I[b]=I.pop(a);s[b]=s.pop(a)
@@ -34,5 +34,5 @@ for ch in G:
     if ch in hit+T:
         dx=round(500-x) if w>550 else 0;dy=round(380-y) if h>670 else 0
         G[ch]=[[(o[0],)+tuple((p[0]+dx,p[1]+dy) for p in o[1:]) for o in c] for c in G[ch]]
-print(len(G),hit);pickle.dump((G,s),open('g8.pkl','wb'));pickle.dump(I,open('g8.pkl.info','wb'))
+print(len(G),hit);pickle.dump((G,s),open('g10.pkl','wb'));pickle.dump(I,open('g10.pkl.info','wb'))
 open('hit.txt','w').write(hit+T)

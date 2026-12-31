@@ -23,7 +23,7 @@ for c in sorted(G):
 for a,b in alias:
     if ord(a) not in cm and ord(b) in cm:cm[ord(a)]=cm[ord(b)]
 fb=FontBuilder(1000,isTTF=False);fb.setupGlyphOrder(order);fb.setupCharacterMap(cm)
-nm={'familyName':'Hong Kong Type','styleName':'Regular','uniqueFontIdentifier':'HongKongType-0.2','fullName':'Hong Kong Type','psName':'HongKongType-Regular','version':'Version 0.200','description':'Revival traced from single printings, wear kept, from the Hong Kong Type (香港字) as printed in Lobscheid, English and Chinese Dictionary, 1866-69.'}
+nm={'familyName':'Hong Kong Type','styleName':'Regular','uniqueFontIdentifier':'HongKongType-0.2.1','fullName':'Hong Kong Type','psName':'HongKongType-Regular','version':'Version 0.201','description':'Revival traced from single printings, wear kept, from the Hong Kong Type (香港字) as printed in Lobscheid, English and Chinese Dictionary, 1866-69.'}
 fb.setupCFF(nm['psName'],{'FullName':nm['fullName'],'FamilyName':nm['familyName'],'Weight':'Regular'},cs,{})
 fb.setupHorizontalMetrics(adv);fb.setupHorizontalHeader(ascent=880,descent=-120)
 fb.setupNameTable({**nm,'familyName':{'en':nm['familyName'],'zh-Hant-HK':'香港字試作'}} if False else nm)
