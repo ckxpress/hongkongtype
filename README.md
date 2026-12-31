@@ -36,5 +36,9 @@ The characters come from scans of volumes 1 to 3 of Wilhelm Lobscheid's *English
 3. `crop2.py`, `stack.py`, `stack2.py`: cut out every character and group the printings
 4. `label.py`, `dec.py`, `map2.py`: check identities; `data/map2.json` is the result
 5. `trace2.py`, `pick.py`, `build3.py`, `final.py`: choose one printing, remove neighbouring ink, trace, apply manual fixes
-6. `font2.py`, `page.py`: build the font files and the tester page
+6. `font2.py`, `licence.py`, `page.py`: build the font files, add the licence notice, make the tester page
 7. `sheet.py`, `proof.py`, `flat.py`, `cmp.py`: proofing
+
+## Licence
+
+The fonts and everything else in this repository are licensed under the [SIL Open Font License 1.1](OFL.txt). You may use, change and share them, including in commercial work, but not sell the fonts by themselves. Fonts made from them must stay under the same licence.
