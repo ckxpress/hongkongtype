@@ -25,7 +25,7 @@ The characters come from scans of volumes 1 to 3 of Wilhelm Lobscheid's *English
 
 ## Tester page
 
-`site/index.html` is a type tester. Serve the folder locally, for example with `python3 -m http.server`, and open it in a browser.
+Try the font at <https://ckxpress.github.io/hongkongtype/>. The page's files are in `docs/`.
 
 ## Scripts
 
