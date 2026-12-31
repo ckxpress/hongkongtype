@@ -13,7 +13,7 @@ The two install under different family names, "Hong Kong Type" and "Hong Kong Ty
 
 ## Source
 
-The characters come from scans of volumes 1 to 3 of Wilhelm Lobscheid's *English and Chinese Dictionary* (英華字典, 1866–69). A character is about 52 pixels tall in the scans. The scans are not in this repository. `data/sources.csv` lists the scan and position each 0.2 character was traced from.
+The characters come from scans of volumes 1 to 3 of Wilhelm Lobscheid's *English and Chinese Dictionary* (英華字典, 1866–69). A character is about 52 pixels tall in the scans. Scans of the reference books, where they can be shared, are in [`ref/`](ref/README.md). `data/sources.csv` lists the scan and position each 0.2 character was traced from.
 
 ## Known gaps
 
@@ -41,4 +41,4 @@ Try the font at <https://ckxpress.github.io/hongkongtype/>. The page's files are
 
 ## Licence
 
-The fonts and everything else in this repository are licensed under the [SIL Open Font License 1.1](OFL.txt). You may use, change and share them, including in commercial work, but not sell the fonts by themselves. Fonts made from them must stay under the same licence.
+The fonts and everything else in this repository, except the library scans in `ref/`, are licensed under the [SIL Open Font License 1.1](OFL.txt). You may use, change and share them, including in commercial work, but not sell the fonts by themselves. Fonts made from them must stay under the same licence.
